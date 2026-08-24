@@ -19,8 +19,8 @@ This demo showcases a real-time health monitoring system built on the FRDM-S32K3
 6. [Release Notes](#step6)
 
 ## 1. Software and Tools<a name="step1"></a>
-This example was developed using the FRDM Automotive Bundle for S32K3. To download and install the complete software and tools ecosystem, use the following link:<br>
-- [ S32K3 FRDM Automotive Board Installation Package](https://www.nxp.com/app-autopackagemgr/automotive-software-package-manager:AUTO-SW-PACKAGE-MANAGER?currentTab=0&selectedDevices=S32K3&applicationVersionID=156)
+This example was developed using the FRDM Automotive Bundle for S32K3 + S32M27. To download and install the complete software and tools ecosystem, use the following link:
+- [ FRDM Automotive S32K3 + S32M27 Board Installation Package](https://www.nxp.com/app-autopackagemgr/automotive-software-package-manager:AUTO-SW-PACKAGE-MANAGER?currentTab=0&selectedDevices=S32K3&applicationVersionID=203)
 
 ## 2. Hardware<a name="step2"></a>
 ### 2.1 Required Hardware
@@ -36,11 +36,11 @@ This example was developed using the FRDM Automotive Bundle for S32K3. To downlo
 ### 2.2 Hardware Connections
 | FRDM-A-S32K344   | Header Pin |I/O| FRDM Shield  | Click Board   | Click Pin | Description  |
 |------------------|------------|---|--------------|---------------|-----------|--------------|
-| PTD2 GPIO  | JA1 pin 1   | → | D2           | Hear Rate 4 Click | INT       | Interrupt Pin|
-| PTC6 LPI2C1_SDA  | J2 pin 17  | → | D14          | Hear Rate 4 Click   | SDA       | I2C SDA Pin  |
-| PTC7 LPI2C1_SCL  | J2 pin 19  | → | D15          | Hear Rate 4 Click   | SCL       | I2C SCL Pin  |
-| GND              | JA3 pin 13 | → | GND          | Hear Rate 4 Click | GND       | Ground       |
-| VDD_PERH         | JA3 pin 7  | → | 3.3V         | Hear Rate 4 Click | 3V3       | Power Supply |
+| PTD2 GPIO  | JA1 pin 1   | → | D2           | Heart Rate 4 Click | INT       | Interrupt Pin|
+| PTC6 LPI2C1_SDA  | J2 pin 17  | → | D14          | Heart Rate 4 Click   | SDA       | I2C SDA Pin  |
+| PTC7 LPI2C1_SCL  | J2 pin 19  | → | D15          | Heart Rate 4 Click   | SCL       | I2C SCL Pin  |
+| GND              | JA3 pin 13 | → | GND          | Heart Rate 4 Click | GND       | Ground       |
+| VDD_PERH         | JA3 pin 7  | → | 3.3V         | Heart Rate 4 Click | 3V3       | Power Supply |
 | PTA3 GPIO     | JA1 pin 11   | ← | D5           | OLED B Click   | D/C       | I2C Slave Address Selection Pin|
 | PTA13 GPIO     | J4 pin 5   | ← | A2           | OLED B Click   | RST       | Reset Pin|
 | PTC10 GPIO     | J2 pin 3   | ← | D9           | OLED B Click   | CS       | Communication Enable Pin|
@@ -130,3 +130,4 @@ Questions regarding the content/correctness of this example can be entered as Is
 | Version | Description / Update                           | Date                        |
 |:-------:|------------------------------------------------|----------------------------:|
 | 1.0     | Initial release on Application Code Hub        | June 10<sup>th</sup> 2026     |
+| 1.1     | Updated to FRDM Automotive S32K3 + S32M27 (RTD 7.0.1)        |August 24<sup>th</sup> 2026|
